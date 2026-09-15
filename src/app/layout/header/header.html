@@ -1,9 +1,14 @@
-<header
+<!-- <header
   class="fixed top-0 left-0 right-0 z-50 transition-all duration-300"
   [ngClass]="{
     'bg-white/95 backdrop-blur-md shadow-sm border-b border-[#D4DEF0]': scrolled(),
     'bg-transparent': !scrolled()
   }"
+> -->
+
+<header
+  class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-white"
+
 >
   <div class="max-w-7xl mx-auto px-6 lg:px-8">
     <div class="flex items-center justify-between h-16 lg:h-20">
@@ -46,9 +51,9 @@
           class="text-sm font-medium transition-colors"
           [ngClass]="{
             'text-[#1A56DB]': currentPage === item && scrolled(),
-            'text-white': currentPage === item && !scrolled(),
+            'text-blue-500': currentPage === item && !scrolled(),
             'text-[#6B7A99] hover:text-[#0B1E3D]': currentPage !== item && scrolled(),
-            'text-blue-200 hover:text-white': currentPage !== item && !scrolled()
+            'text-black hover:text-blue-600': currentPage !== item && !scrolled()
           }"
         >
           {{ item }}

@@ -20,7 +20,7 @@ export const routes: Routes = [
     title: 'Asbestos Survey London | Asbestos Surveying & Sampling Services',
   },
   {
-    path: 'contact us',
+    path: 'contact',
     loadComponent: () =>
       import('./pages/contact/contact').then((m) => m.Contact),
     title: 'Contact Asbestos London Services | Book an Asbestos Survey London',

@@ -18,7 +18,7 @@ export class Header {
   scrolled = signal(false);
   menuOpen = signal(false);
 
-  nav: string[] = ['Home', 'Services', 'Contact Us'];
+  nav: string[] = ['Home', 'Services', 'Contact'];
   whatsappUrl: string =
     'https://wa.me/447498043736?text=Hello%2C%20I%20would%20like%20to%20book%20an%20asbestos%20survey%20in%20London.%20Please%20can%20you%20provide%20availability%3F';
 
